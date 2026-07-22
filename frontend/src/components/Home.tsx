@@ -5,7 +5,7 @@ import logoUrl from "../assets/logo.svg";
 export default class Home extends Component {
   template() {
     return (
-      <div>
+      <div class="page-content">
         <h1>
           <code>emmalu</code>
         </h1>
