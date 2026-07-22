@@ -30,6 +30,14 @@ export default class App extends Component {
             variant="default"
             size="large"
             circle
+            click={() => router.push("/blog")}
+          >
+            <sl-icon name="file-text" />
+          </sl-button>
+          <sl-button
+            variant="default"
+            size="large"
+            circle
             href="https://linkedin.com/in/elpaz"
             target="_blank"
           >
