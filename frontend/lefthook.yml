@@ -1,0 +1,13 @@
+pre-commit:
+  commands:
+    typecheck:
+      run: npx tsc --noEmit
+      skip:
+        - merge
+        - rebase
+    biome:
+      glob: "src/**/*.{ts,tsx,css,json}"
+      run: npx biome lint --write {staged_files}
+      skip:
+        - merge
+        - rebase

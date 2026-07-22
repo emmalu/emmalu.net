@@ -1,0 +1,17 @@
+{
+  "files": [],
+  "compilerOptions": {
+    "skipLibCheck": true
+  },
+  "references": [
+    {
+      "path": "./tsconfig.app.json"
+    },
+    {
+      "path": "./tsconfig.node.json"
+    }
+  ],
+  "include": [
+    "node_modules/@geajs/vite-plugin/gea-env.d.ts"
+  ]
+}

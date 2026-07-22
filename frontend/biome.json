@@ -1,0 +1,13 @@
+{
+  "files": {
+    "includes": ["src/**/*", "!!**/dist"],
+    "ignoreUnknown": true
+  },
+  "linter": {
+    "enabled": true
+  },
+  "formatter": {
+    "indentStyle": "space",
+    "indentWidth": 2
+  }
+}
