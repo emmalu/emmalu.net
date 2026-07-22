@@ -8,8 +8,8 @@ This site has been built with React, TypeScript, and Vite.
 
 Tooling includes:
 
-- ESLint rules
-- Prettier for code formatting
+- Biome for modern JS linting and formatting
+- Lefthook for pre-commit checks
 - [Shoelace](https://shoelace.style/) web components
 - Bootstrap [icons](https://icons.getbootstrap.com/)
 
