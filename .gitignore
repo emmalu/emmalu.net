@@ -1,0 +1,7 @@
+*.env*
+
+# LOCAL CONFIG
+.DS_Store
+
+# TEMP IGNORES
+infra/
