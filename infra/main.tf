@@ -11,14 +11,22 @@ provider "cloudflare" {
   api_token = var.cloudflare_api_token
 }
 
-resource "cloudflare_dns_record" "www" {
+resource "cloudflare_dns_record" "root" {
   zone_id = var.zone_id
-  name    = "www"
-  content = "203.0.113.10"
-  type    = "A"
+  name    = var.domain
+  content = cloudflare_pages_project.site.subdomain
+  type    = "CNAME"
   ttl     = 1
   proxied = true
-  comment = "Domain verification record"
+}
+
+resource "cloudflare_dns_record" "www" {
+  zone_id = var.zone_id
+  name    = "www.${var.domain}"
+  content = cloudflare_pages_project.site.subdomain
+  type    = "CNAME"
+  ttl     = 1
+  proxied = true
 }
 
 # Builds and hosts the site from GitHub
@@ -43,4 +51,22 @@ resource "cloudflare_pages_project" "site" {
       preview_deployment_setting     = "none"
     }
   }
+
+  # Cloudflare fills in defaults here, which would show up as changes in every plan
+  lifecycle {
+    ignore_changes = [source, deployment_configs]
+  }
+}
+
+# Tells the Pages project to answer for these addresses
+resource "cloudflare_pages_domain" "root" {
+  account_id   = var.account_id
+  project_name = cloudflare_pages_project.site.name
+  name         = var.domain
+}
+
+resource "cloudflare_pages_domain" "www" {
+  account_id   = var.account_id
+  project_name = cloudflare_pages_project.site.name
+  name         = "www.${var.domain}"
 }
