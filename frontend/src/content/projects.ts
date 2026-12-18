@@ -21,7 +21,7 @@ export const projects: Project[] = [
   },
   {
     name: "PARK-Or",
-    org: "emmalu.net",
+    org: "EP",
     year: 2021,
     desc: "Find a Charleston park by activity, or choose one at random!",
     link: "https://park-or.onrender.com",
