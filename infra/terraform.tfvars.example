@@ -1,0 +1,4 @@
+cloudflare_api_token = "<CLOUDFLARE_API_TOKEN>"
+domain = "<DOMAIN_NAME>"
+zone_id = "<ZONE_ID>"
+account_id = "<ACCOUNT_ID>"
