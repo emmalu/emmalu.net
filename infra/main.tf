@@ -20,3 +20,27 @@ resource "cloudflare_dns_record" "www" {
   proxied = true
   comment = "Domain verification record"
 }
+
+# Builds and hosts the site from GitHub
+resource "cloudflare_pages_project" "site" {
+  account_id        = var.account_id
+  name              = "emmalu-net"
+  production_branch = "main"
+
+  build_config = {
+    root_dir        = "frontend"
+    build_command   = "pnpm build"
+    destination_dir = "dist"
+  }
+
+  source = {
+    type = "github"
+    config = {
+      owner                          = "emmalu"
+      repo_name                      = "emmalu.net"
+      production_branch              = "main"
+      production_deployments_enabled = true
+      preview_deployment_setting     = "none"
+    }
+  }
+}
