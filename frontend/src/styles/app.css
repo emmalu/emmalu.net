@@ -1,0 +1,167 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+@layer base {
+  html,
+  body {
+    height: 100%;
+    background-color: #b3c9d4;
+    color: #1a1a1a;
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen",
+      "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue",
+      sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1 {
+    font-size: 1.875rem;
+    font-weight: 600;
+    margin-bottom: 1.5rem;
+    color: #4a7c7c;
+  }
+
+  h2 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+    color: #1a1a1a;
+  }
+
+  h3 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-top: 1.5rem;
+    margin-bottom: 0.75rem;
+    color: #1a1a1a;
+  }
+
+  p {
+    margin-bottom: 1rem;
+    line-height: 1.625;
+    color: #1a1a1a;
+  }
+
+  a {
+    color: #4a7c7c;
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+
+  a:hover {
+    color: #5a9090;
+    text-decoration: underline;
+  }
+
+  code {
+    background-color: #f5f7f8;
+    padding: 0.2em 0.4em;
+    border-radius: 0.25rem;
+    font-family: source-code-pro, Menlo, Monaco, Consolas, 'Ubuntu Mono',
+      monospace;
+    font-size: 0.9em;
+    color: #d63384;
+  }
+
+  pre {
+    background-color: #1e1e1e;
+    color: #d4d4d4;
+    padding: 1rem;
+    border-radius: 0.5rem;
+    overflow-x: auto;
+    margin-bottom: 1rem;
+    font-family: Monaco, Menlo, 'Ubuntu Mono', monospace;
+    font-size: 0.875rem;
+    line-height: 1.4;
+  }
+
+  pre code {
+    background-color: transparent;
+    color: inherit;
+    padding: 0;
+  }
+
+  ul,
+  ol {
+    margin-left: 2rem;
+    margin-bottom: 1rem;
+  }
+
+  ul {
+    list-style: disc;
+  }
+
+  ol {
+    list-style: decimal;
+  }
+
+  li {
+    margin-bottom: 0.5rem;
+    line-height: 1.625;
+  }
+
+}
+
+wa-timeline {
+  --connector-color: #4a7c7c;
+  --connector-gap: 0px;
+}
+
+wa-timeline-item::part(marker) {
+  background-color: #fde08a;
+  color: #4b5563;
+}
+
+wa-timeline-item.current::part(marker) {
+  background-color: #2f5d5d;
+  border: 2px solid #eab308;
+  color: #fff;
+}
+
+@layer utilities {
+  .page {
+    animation: fadeIn 0.2s ease-in;
+    max-width: 56rem;
+    margin: 0 auto;
+  }
+
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  nav {
+    flex-direction: row;
+    border-right: none;
+    border-bottom: 1px solid #d0d0d0;
+    width: 100%;
+    padding: 1rem;
+    gap: 0.5rem;
+    justify-content: flex-start;
+    overflow-x: auto;
+  }
+
+  nav button,
+  nav a {
+    width: 3rem;
+    height: 3rem;
+  }
+
+  #router-view {
+    padding: .5rem;
+  }
+
+  /*h1 {
+    font-size: 1.5rem;
+  }*/
+}

@@ -1,0 +1,5 @@
+overrides:
+  # Unused SSR support; pulls in deprecated node-domexception
+  "@awesome.me/webawesome>@lit-labs/ssr": "-"
+  # typography pins 6.0.10, which has GHSA-rj75-hqrm-r3gf
+  "@tailwindcss/typography>postcss-selector-parser": "^6.1.5"
