@@ -23,7 +23,7 @@ export const projects: Project[] = [
     name: "PARK-Or",
     org: "emmalu.net",
     year: 2021,
-    desc: "Find a Charleston park by activity, or let it surprise you",
+    desc: "Find a Charleston park by activity, or choose one at random!",
     link: "https://park-or.onrender.com",
     image: "park-or.webp",
     tools: ["MapLibre", "Svelte", "Charleston GIS Data"],
