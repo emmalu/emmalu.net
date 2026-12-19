@@ -27,6 +27,8 @@ export async function About(): Promise<HTMLElement> {
       link.target = '_blank'
       link.className = 'underline decoration-1 underline-offset-4'
     }
+    // Lines the text up with the awards above
+    media.querySelector('ul')?.classList.add('max-md:ml-0')
     container.append(media)
   } catch {
     // The rest of the page still works without this section
