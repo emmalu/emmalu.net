@@ -139,20 +139,19 @@ wa-timeline-item.current::part(marker) {
   }
 }
 
+@media (min-width: 768px) {
+  .tags-mobile {
+    display: none;
+  }
+}
+
 @media (max-width: 767px) {
+  .tags-desktop {
+    display: none;
+  }
+
   #router-view {
     padding: 1.25rem;
-  }
-
-  .tags {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 0.5rem;
-  }
-
-  .tags span {
-    display: none;
   }
 
   /*h1 {
