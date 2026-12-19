@@ -14,6 +14,6 @@ If you have an idea or a question about my work, please reach out on <a href="ht
 
 _Me he dedicado al desarrollo de herramientas que mejoran los flujos de trabajo geoespaciales, la ciencia y la toma de decisiones. Disfruto mucho de las oportunidades que se me presentan para hacer **mapas y visualizaciones** importantes que utilizan datos geográficos para **informar a las personas**._
 
-_Si tienes ideas o preguntas sobre mis trabajos, no dudes en contactarme a través de <a href="https://linkedin.com/in/elpaz" target="_blank" class="underline decoration-1 underline-offset-4">LinkedIn</a>.
+_Si tienes ideas o preguntas sobre mis trabajos, no dudes en contactarme a través de <a href="https://linkedin.com/in/elpaz" target="_blank" class="underline decoration-1 underline-offset-4">LinkedIn</a>._
 
 </div>
