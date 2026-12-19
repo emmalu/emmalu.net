@@ -1,6 +1,6 @@
 # Hi, I'm Emma
 
-`Geospatial Professional` &dot; `Software Developer` &dot; `Tech Enthusiast`
+<p class="tags"><code>Geospatial Professional</code> <span>&dot;</span> <code>Software Developer</code> <span>&dot;</span> <code>Tech Enthusiast</code></p>
 
 <img src="/images/ep.webp" alt="Profile" width="500" height="500" style="border-radius: 50%; object-fit: cover;">
 
